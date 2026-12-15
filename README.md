@@ -17,9 +17,10 @@
 
 <h2>🧬 Bioengineering and Genomics Projects</h2>
 
-- <b>R-Studio, Linux</b>
+- <b>R-Studio, Linux
+  - <a href="https://github.com/nicodero55/metagenome-assembly.Genomic/tree/main">Genome Deep Sequencing Analysis</a>
+  - <a href="https://github.com/nicodero55/NGS_FireExposure.Genomics">Differentially Expressed Gene & Mutation Analysis</a>
   - 
-
 <h2>📊 Data Management Projects</h2>
 
 - <b>SQL</b>
