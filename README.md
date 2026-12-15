@@ -1,4 +1,8 @@
-<h1>Hello, I'm Nic! <br/><a href="https://github.com/nicodero55">M.S. Bioinformatics Graduate</a>, <a href="https://www.linkedin.com/in/nicoescudero55">Biotechnology Professional</a>
+<h1>Hello, I'm Nic!
+  <br/><a href="https://github.com/nicodero55">M.S. Bioinformatics Graduate</a>, <a href="https://www.linkedin.com/in/nicoescudero55">Biotechnology Professional</a>
+  
+  <br/><a href="https://linkedin.com/in/nicoescudero55"><img src="https://img.shields.io/badge/-LinkedIn-0072b1?&style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+  
 
 <h2>👨‍💻 Software Development Projects:</h2>
 
