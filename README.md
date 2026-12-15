@@ -7,7 +7,8 @@
 <h2>👨‍💻 Software Development Projects:</h2>
 
 - <b>Machine Learning</b>
-  - 
+  -  <a href="https://github.com/nicodero55/cyber-security.ML">Cybersecurity Attack Detection</a>
+  -
 - <b>PowerShell</b>
   - 
 - <b>Java</b>
@@ -24,7 +25,7 @@
 <h2>📊 Data Management Projects</h2>
 
 - <b>SQL</b>
-  - 
+  - <a href="https://github.com/nicodero55/nba_finances_database.SQL">NBA Finances Relational Database</a>
 - <b>PowerBI</b>
   - 
 
