@@ -16,7 +16,7 @@
 - <b>Python</b>
   - 
 
-<h2>🧬 Bioengineering and Genomics Projects</h2>
+<h2>🧬 Bioinformatics and Genomics Projects</h2>
 
 - <b>R-Studio, Linux</b>
   - <a href="https://github.com/nicodero55/metagenome-assembly.Genomic/tree/main">Genome Deep Sequencing Analysis</a>
