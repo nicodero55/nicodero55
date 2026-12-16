@@ -9,7 +9,7 @@
   - <a href="https://github.com/nicodero55/metagenome-assembly.Genomic/tree/main">Genome Deep Sequencing Analysis</a>
   - <a href="https://github.com/nicodero55/NGS_FireExposure.Genomics">Differentially Expressed Gene & Mutation Analysis</a>
 - <b>Java</b>
-  -   
+  - <a href="https://github.com/nicodero55/sequence_alignment.JAVA">Dynamic Programming Sequence Alignment</a>  
 
 <h2>👨‍💻 Software Development Projects:</h2>
 
