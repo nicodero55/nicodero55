@@ -13,14 +13,11 @@
 
 <h2>👨‍💻 Software Development Projects:</h2>
 
-- <b>Machine Learning</b>
+- <b>Python Machine Learning</b>
   - <a href="https://github.com/nicodero55/cyber-security.ML">Cybersecurity Attack Detection</a>
   - <a href="https://github.com/nicodero55/nn_image_classification.ML">Neural Network Image Classification</a>
-- <b>PowerShell</b>
-  - 
 
-- <b>Python</b>
-  - 
+
    
 <h2>📊 Data Management Projects</h2>
 
