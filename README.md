@@ -1,7 +1,7 @@
 <h1>Hello, I'm Nic!
-  <br/><a href="https://github.com/nicodero55">M.S. Bioinformatics Graduate, B.S. Bioengineering Graduate</a>, <a href="https://www.linkedin.com/in/nicoescudero55">Biotechnology Professional</a>
+  <br/><sub><a href="https://github.com/nicodero55">M.S. Bioinformatics Graduate</a>, <a href="https://github.com/nicodero55">B.S. Bioengineering Graduate</a>, <a href="https://www.linkedin.com/in/nicoescudero55">Biotechnology Professional</a></sub>
   
-  <br/><a href="https://linkedin.com/in/nicoescudero55"><img src="https://img.shields.io/badge/-LinkedIn-0072b1?&style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+  <br/><sup><a href="https://linkedin.com/in/nicoescudero55"><img src="https://img.shields.io/badge/-LinkedIn-0072b1?&style=for-the-badge&logo=linkedin&logoColor=white" /></a></sup>
   
 <h2>🧬 Bioinformatics and Genomics Projects</h2>
 
