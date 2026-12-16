@@ -11,7 +11,7 @@
 - <b>Java</b>
   - <a href="https://github.com/nicodero55/sequence_alignment.JAVA">Dynamic Programming Sequence Alignment</a>  
 
-<h2>👨‍💻 Software Development Projects:</h2>
+<h2>👨‍💻 Software Development Projects</h2>
 
 - <b>Python Machine Learning</b>
   - <a href="https://github.com/nicodero55/cyber-security.ML">Cybersecurity Attack Detection</a>
